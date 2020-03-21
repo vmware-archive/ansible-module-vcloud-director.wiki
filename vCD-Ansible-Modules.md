@@ -1,18 +1,18 @@
 These Ansible Modules help to manage Day 0 operations on VMware vCloud Director. Following are the available modules based on Ansible which helps to automate the workflow onto VMware vCloud Director Platform,
 
-vcd_catalog
-vcd_catalog_item
-vcd_disk
-vcd_external_network
-vcd_org
-vcd_org_vdc
-vcd_roles
-vcd_user
-vcd_vapp
-vcd_vapp_network
-vcd_vapp_vm
-vcd_vapp_vm_disk
-vcd_vapp_vm_nic
-vcd_vapp_vm_snapshot
-vcd_vdc_gateway
-vcd_vdc_network
+1. vcd_catalog
+2. vcd_catalog_item
+3. vcd_disk
+4. vcd_external_network
+5. vcd_org
+6. vcd_org_vdc
+7. vcd_roles
+8. vcd_user
+9. vcd_vapp
+10. vcd_vapp_network
+11. vcd_vapp_vm
+12. vcd_vapp_vm_disk
+13. vcd_vapp_vm_nic
+14. vcd_vapp_vm_snapshot
+15. vcd_vdc_gateway
+16. vcd_vdc_network
