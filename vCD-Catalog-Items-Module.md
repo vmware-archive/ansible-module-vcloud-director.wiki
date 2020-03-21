@@ -133,3 +133,5 @@
 <li>description - (Optional) Description of the catalog item</li>
 <li>operation == "list_vms" (Required) to list catalog item vms</li>
 </ul>
+</li>
+</ol>
