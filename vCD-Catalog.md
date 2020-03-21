@@ -24,6 +24,7 @@
 <li>description - (Required) Description text for the catalog</li>
 <li>state == "present" (Required) to create catalog</li>
 </ul>
+<hr />
 <h5>Update Catalog</h5>
 <pre>
 <code>
@@ -48,6 +49,7 @@
  <li>description - (Required) New description text for the catalog</li>
  <li>state == "update" (Required) to update catalog</li>
  </ul>
+<hr />
  <h5>Delete Catalog</h5>
  <pre>
  <code>
@@ -70,6 +72,7 @@
  </ul>
  </ul>
 </li>
+<hr />
  <li>
  <h3>Catalog Operations</h3>
  <h5>Share/Unshare Catalog</h5>
@@ -94,6 +97,7 @@
  <li>shared - (Optional) true/false to share/unshare the catalog. The default value is true for the argument</li>
  <li>operation == "shared" (Required) to share/unshare catalog</li>
 </ul>
+<hr />
 <h5>List Catalog Items</h5>
  <pre>
  <code>
