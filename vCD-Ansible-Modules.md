@@ -10,7 +10,7 @@ These Ansible Modules help to manage Day 0 operations on VMware vCloud Director.
 8. vcd_user
 9. [vcd_vapp](https://github.com/vmware/ansible-module-vcloud-director/wiki/vCD-vApp-Module)
 10. vcd_vapp_network
-11. vcd_vapp_vm
+11. [vcd_vapp_vm](https://github.com/vmware/ansible-module-vcloud-director/wiki/vCD-vApp-VM-Module)
 12. vcd_vapp_vm_disk
 13. vcd_vapp_vm_nic
 14. vcd_vapp_vm_snapshot
