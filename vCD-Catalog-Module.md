@@ -1,5 +1,4 @@
 <h2>Catalog Example Usage</h2>
-<hr />
 <ol>
 <li>
 <h3>Catalog States</h3>
