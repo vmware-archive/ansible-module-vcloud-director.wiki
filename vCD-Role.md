@@ -10,7 +10,7 @@
  <pre>
  <code>
  - name: create role
-   vcd_role:
+   vcd_roles:
     role_name: test_role
     role_description: test role description
     role_rights:
@@ -41,7 +41,7 @@
  <pre>
  <code>
  - name: update role
-   vcd_role:
+   vcd_roles:
     role_name: test_role
     role_description: test role description
     role_rights:
@@ -72,7 +72,7 @@
  <pre>
  <code>
  - name: delete role
-   vcd_role:
+   vcd_roles:
     role_name: test_role
     state: absent
  </code>
