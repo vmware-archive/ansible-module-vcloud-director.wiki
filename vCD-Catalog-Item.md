@@ -42,6 +42,7 @@
 <li>description - (Optional) catalog item description</li>
 <li>state == "present" (Required) to upload catalog media/ova</li>
 </ul>
+<hr />
 <h5>Delete Catalog Media/Ova</h5>
 <pre>
 <code>
@@ -75,6 +76,7 @@
 </ul>
 </ul>
 </li>
+<hr />
 <li>
 <h3>Catalog Item Operations</h3>
 <h5>Capture Vapp</h5>
@@ -109,6 +111,7 @@
 <li>overwrite - (Optional) true/false, Flag indicating if the item in the catalog has to be overwritten if it already exists. If it doesn't exist, this flag is not used. The default value is false</li>
 <li>operation == "capturevapp" (Required) to capture vApp as a template into a catalog</li>
 </ul>
+<hr />
 <h5>List Catalog Item vms</h5>
 <pre>
 <code>
