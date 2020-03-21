@@ -114,3 +114,5 @@
  <li>catalog_name - (Required) Name of the catalog</li>
  <li>operation == "list_items" (Required) to list catalog items</li>
 </ul>
+</li>
+</ol>
