@@ -39,10 +39,11 @@ used.
 <li>
 disks - (Optional) list of disk. It has information about disk size and disk controller
 <ul>
+<li>name - (Optional) name of the disk</li>
 <li>size - (Required) an integer disk size which internally converted in size of MB</li>
 <li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
 VirtualSCSI, lsilogic, lsilogicsas, buslogic</li> 
-<ul>
+</ul>
 </li>
 <li>state == "present" (Required) to create disk</li>
 </ul>
@@ -59,8 +60,9 @@ VirtualSCSI, lsilogic, lsilogicsas, buslogic</li>
     vm_name: "test_vm"
     vapp: "test_vapp"
     vdc: "test_vdc"
-    disk_name: "Hard disk 3"
-    size: "10240"
+    disks:
+      - name: Hard disk 1
+        size: 3
     state: "update"
 </code>
 </pre>
@@ -80,8 +82,15 @@ b) Hard drives part of the VM snapshot may not be able to resize.
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>disk_name - (Required) name of the disk to be updated</li>
-<li>size - new size of the disk</li>
+<li>
+disks - (Optional) list of disk. It has information about disk size and disk controller
+<ul>
+<li>name - (Optional) name of the disk</li>
+<li>size - (Required) an integer disk size which internally converted in size of MB</li>
+<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
+VirtualSCSI, lsilogic, lsilogicsas, buslogic</li>
+</ul>
+</li>
 <li>state == "update" (Required) to update disk</li>
 </ul>
 </ul>
@@ -98,8 +107,8 @@ b) Hard drives part of the VM snapshot may not be able to resize.
      vapp: "test_vapp"
      vdc: "test_vdc"
      disks:
-       - 'Hard disk 3'
-       - 'Hard disk 4'
+       - name: 'Hard disk 3'
+       - name: 'Hard disk 4'
      state: "absent"
 </code>
 </pre>
@@ -114,7 +123,15 @@ b) Hard drives part of the VM snapshot may not be able to resize.
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>disks - (Required) list of the disk names to be deleted</li>
+<li>
+disks - (Optional) list of disk. It has information about disk size and disk controller
+<ul>
+<li>name - (Optional) name of the disk</li>
+<li>size - (Required) an integer disk size which internally converted in size of MB</li>
+<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
+VirtualSCSI, lsilogic, lsilogicsas, buslogic</li> 
+</ul>
+</li>
 <li>state == "absent" (Required) to delete disk</li>
 </ul>
 </ul>
