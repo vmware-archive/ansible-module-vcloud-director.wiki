@@ -39,10 +39,9 @@ used.
 <li>
 disks - (Optional) list of disk. It has information about disk size and disk controller
 <ul>
-<li>name - (Optional) name of the disk</li>
 <li>size - (Required) an integer disk size which internally converted in size of MB</li>
 <li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
-VirtualSCSI, lsilogic, lsilogicsas, buslogic</li> 
+`VirtualSCSI, lsilogic, lsilogicsas, buslogic`</li> 
 </ul>
 </li>
 <li>state == "present" (Required) to create disk</li>
@@ -85,10 +84,8 @@ b) Hard drives part of the VM snapshot may not be able to resize.
 <li>
 disks - (Optional) list of disk. It has information about disk size and disk controller
 <ul>
-<li>name - (Optional) name of the disk</li>
+<li>name - (Required) name of the disk</li>
 <li>size - (Required) an integer disk size which internally converted in size of MB</li>
-<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
-VirtualSCSI, lsilogic, lsilogicsas, buslogic</li>
 </ul>
 </li>
 <li>state == "update" (Required) to update disk</li>
@@ -126,10 +123,7 @@ VirtualSCSI, lsilogic, lsilogicsas, buslogic</li>
 <li>
 disks - (Optional) list of disk. It has information about disk size and disk controller
 <ul>
-<li>name - (Optional) name of the disk</li>
-<li>size - (Required) an integer disk size which internally converted in size of MB</li>
-<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
-VirtualSCSI, lsilogic, lsilogicsas, buslogic</li> 
+<li>name - (Required) name of the disk</li>
 </ul>
 </li>
 <li>state == "absent" (Required) to delete disk</li>
