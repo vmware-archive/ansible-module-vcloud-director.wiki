@@ -13,7 +13,11 @@
      vm_name: "test_vm"
      vapp: "test_vapp"
      vdc: "test_vdc"
-     size: "10240"
+     disks:
+      - size: 1
+        controller: lsilogic
+      - size: 1
+        controller: VirtualSCSI
      state: "present"
 </code>
 </pre>
@@ -32,7 +36,14 @@ used.
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>size - (Required) size in MB of the new disk</li>
+<li>
+disks - (Optional) list of disk. It has information about disk size and disk controller
+<ul>
+<li>size - (Required) an integer disk size which internally converted in size of MB</li>
+<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
+VirtualSCSI, lsilogic, lsilogicsas, buslogic</li> 
+<ul>
+</li>
 <li>state == "present" (Required) to create disk</li>
 </ul>
 </ul>
