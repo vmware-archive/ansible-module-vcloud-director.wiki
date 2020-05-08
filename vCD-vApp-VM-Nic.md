@@ -109,6 +109,8 @@
 <li>state == "absent" (Required) to delete nic</li>
 </ul>
 </li>
+<br />
+<h5><b>Note: VM should be in POWERED OFF state before deleting Nic(s).</b></h5>
 <hr />
 <li>
 <h3>Vapp VM NIC Operations</h3>
