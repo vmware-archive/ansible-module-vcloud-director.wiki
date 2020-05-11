@@ -49,6 +49,7 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>
 <h5>Update Vapp Network</h5>
 </li>
+</ul>
 <pre>
 <code>
  - name: update vapp network
@@ -75,12 +76,12 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>description - (Optional) new description of the network</li>
 <li>state == update (Required) to delete vapp network</li>
 </ul>
-</li>
 <hr />
 <ul>
 <li>
 <h5>Delete Vapp Network</h5>
 </li>
+</ul>
 <pre>
 <code>
  - name: delete vapp network
@@ -104,8 +105,6 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>vapp - (Required) name of the vapp</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>state == "absent" (Required) to delete vapp network</li>
-</ul>
-</li>
 </li>
 <li>
 <h3>Vapp Network Operations</h3>
