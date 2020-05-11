@@ -104,7 +104,7 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>network - (Required) name of the network</li>
 <li>vapp - (Required) name of the vapp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>state == "absent" (Required) to delete vapp network</li>
+<li>state == absent (Required) to delete vapp network</li>
 </li>
 <li>
 <h3>Vapp Network Operations</h3>
