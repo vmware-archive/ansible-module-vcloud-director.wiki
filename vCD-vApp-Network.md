@@ -56,7 +56,7 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
     vapp: web2
     vdc: test_vdc
     network: sample
-    new_network: sample_@
+    new_network: sample_2
     state: update
 </code>
 </pre>
@@ -85,11 +85,11 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <code>
  - name: delete vapp network
    vcd_vapp_network:
-    network: "web2Network"
-    vapp: "web2"
-    vdc: "test_vdc"
+    network: web2Network
+    vapp: web2
+    vdc: test_vdc
     network: sample
-    state: "absent"
+    state: absent
 </code>
 </pre>
 <h5>Argument Reference</h5>
@@ -105,6 +105,7 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>state == "absent" (Required) to delete vapp network</li>
 </ul>
+</li>
 </li>
 <li>
 <h3>Vapp Network Operations</h3>
@@ -134,4 +135,5 @@ For example, [192.168.1.2-192.168.1.49, 192.168.1.100-192.168.1.149]</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == read (Required) to read vapp network</li>
 </ul>
+</li>
 </ol>
