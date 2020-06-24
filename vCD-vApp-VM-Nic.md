@@ -38,6 +38,7 @@
 <li>ip_address - (Required) Set Ip Address of newly added Nic</li>
 <li>is_primary - (Optional) True, if its a primary nic of the VM</li>
 <li>is_connected - (Optional) True, if the nic has to be connected</li>
+<li>adapter_type - (Optional) nic adapter type.One of NetworkAdapterType values</li>
 <li>state == "present" (Required) to create nic</li>
 </ul>
 <hr />
