@@ -14,6 +14,7 @@
     username: "test_user"
     userpassword: test_password
     role_name: "Organization Administrator"
+    org_name: test_org_name
     full_username: "test_admin_user"
     description: "admin test user"
     email: "testuser@test.com"
@@ -43,6 +44,7 @@
  <li>userpassword - (Required) The password of the user (must be at least 6
  characters long)</li>
  <li>role_name - (Required) User role name</li>
+ <li>org_name - (Required) Org name for which user is being created</li>
  <li>full_username - (Optional) The full name of the user</li>
  <li>description - (Optional) The description for the User</li>
  <li>email - (Optional) The email of the user</li>
