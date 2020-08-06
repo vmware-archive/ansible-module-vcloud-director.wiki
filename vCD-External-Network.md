@@ -95,7 +95,7 @@
  <li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
  <li>network_name - Name of network to be deleted</li>
  <li>force_delete - (Optional) boolean flag to delete network forcefully</li>
- <li>state - (Required) "absent" to delete role</li>
+ <li>state - (Required) "absent" to delete vCD External Network</li>
 </ul>
 <hr />
 <li>
