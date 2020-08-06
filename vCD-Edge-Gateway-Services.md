@@ -108,7 +108,7 @@
  <li>gateway - (Required) name of gateway</li>
  <li>service - (Required) name of service e.g "firewall"</li>
  <li>service_params - (Required) required arguments to delete gateway service</li>
- <li>state - (Required) "absent" to deletevCD Edge gateway service</li>
+ <li>state - (Required) "absent" to delete vCD Edge gateway service</li>
 </ul>
 <hr />
 <li>
