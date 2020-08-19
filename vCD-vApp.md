@@ -133,49 +133,6 @@
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == "poweroff" (Required) to power off vapp</li>
 </ul>
-<h5>Undeploy vapp</h5>
-<pre>
-<code>
- - name: undeploy vapp
-   vcd_vapp:
-    vapp_name: "test_vapp"
-    vdc: "test_vdc"
-    operation: "undeploy"
-</code>
-</pre>
-<h5>Argument Reference</h5>
-<ul>
-<li>user - (Optional) - vCloud Director user name</li>
-<li>password - (Optional) - vCloud Director password</li>
-<li>org - (Optional) - vCloud Director org name to log into</li>
-<li>host - (Optional) - vCloud Director host name</li>
-<li>api_version - (Optional) - Pyvcloud API version</li>
-<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
-<li>vapp_name - (Required) name of the vApp to be undeploy</li>
-<li>vdc - (Required) name of the vdc</li>
-<li>operation == "undeploy" (Required) to undeploy vapp</li>
-</ul>
-<h5>Deploy vapp</h5>
-<pre>
-<code>
- - name: deploy vapp
-   vcd_vapp:
-    vapp_name: "test_vapp"
-    vdc: "test_vdc"
-    operation: "deploy"
-</code>
-</pre>
-<ul>
-<li>user - (Optional) - vCloud Director user name</li>
-<li>password - (Optional) - vCloud Director password</li>
-<li>org - (Optional) - vCloud Director org name to log into</li>
-<li>host - (Optional) - vCloud Director host name</li>
-<li>api_version - (Optional) - Pyvcloud API version</li>
-<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
-<li>vapp_name - (Required) name of the vApp to be deploy</li>
-<li>vdc - (Required) name of the vdc</li>
-<li>operation == "deploy" (Required) to deploy vapp</li>
-</ul>
 <h5>Get list of vms</h5>
 <pre>
 <code>
