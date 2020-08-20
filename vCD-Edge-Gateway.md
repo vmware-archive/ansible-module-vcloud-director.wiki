@@ -61,7 +61,7 @@ e.g., {'ext_net' : {100 : 100}}</li>
 <li>is_flips_mode_enabled - (Optional) is_flips_mode_enabled. default value is False</li>
 <li>edgeGatewayType - (Optional) edge gateway type. possible values will
 be NSXV_BACKED/NSXT_BACKED/NSXT_IMPORTED</li>
-<li>state == "present" (Required) to create org</li>
+<li>state == "present" (Required) to create edge gateway</li>
 </ul>
 <hr />
 <ul>
@@ -96,7 +96,7 @@ be NSXV_BACKED/NSXT_BACKED/NSXT_IMPORTED</li>
 <li>ha_enabled - (Optional) is ha enabled for the gateway. default
 value is None</li>
 <li>description - (Optional) description of the new gateway</li>
-<li>state == "update" (Required) to update org</li>
+<li>state == "update" (Required) to update edge gateway</li>
 </ul>
 <hr />
 <ul>
@@ -125,7 +125,7 @@ value is None</li>
 <li>org_name - (Required) name of the organization</li>
 <li>vdc_name - (Required) name of the vdc</li>
 <li>gateway_name - (Required) name of the edge gateway</li>
-<li>state == "absent" (Required) to delete org</li>
+<li>state == "absent" (Required) to delete edge gateway</li>
 </ul>
 <hr />
 <li>
@@ -160,7 +160,7 @@ value is None</li>
 <li>gateway_name - (Required) name of the edge gateway</li>
 <li>ext_net_subnet_allocated_ip_pool - (Required) updated subnet ip ranges for
 the external network</li>
-<li>operation == "update_ip_pool" (Required) to read organization</li>
+<li>operation == "update_ip_pool" (Required) to update the subnet ip pool attached with the external network of a edge gateway</li>
 </ul>
 <hr />
 <ul>
@@ -196,8 +196,7 @@ the external network</li>
 external network to subnet ip with ip assigned in case of manual
 else Auto e.g., {"ext_net' : {'10.3.2.1/24' : Auto/10.3.2.2}}
 </li>
-<li>operation == "add_network" (Required) to add rights to the organization
-</li>
+<li>operation == "add_network" (Required) to add a new external network to edge gateway</li>
 </ul>
 <hr />
 <ul>
@@ -230,7 +229,7 @@ else Auto e.g., {"ext_net' : {'10.3.2.1/24' : Auto/10.3.2.2}}
 <li>vdc_name - (Required) name of the vdc</li>
 <li>gateway_name - (Required) name of the edge gateway</li>
 <li>external_networks - (Required) list of external networks to be removed</li>
-<li>operation == "remove_network" (Required) to remove rights from the organization</li>
+<li>operation == "remove_network" (Required) to remove an external network from edge gateway</li>
 </ul>
 </li>
 </ol>
