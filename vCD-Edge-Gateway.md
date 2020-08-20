@@ -214,7 +214,6 @@ else Auto e.g., {"ext_net' : {'10.3.2.1/24' : Auto/10.3.2.2}}
     external_networks:
       - external-network
     operation: remove_network
-  register: output
 </code>
 </pre>
 <h5>Argument Reference</h5>
