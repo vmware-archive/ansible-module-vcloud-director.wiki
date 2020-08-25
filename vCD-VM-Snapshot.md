@@ -36,9 +36,11 @@
  <li>vdc_name - (Required) - vCloud Director ORG VDC Name</li>
  <li>vapp_name - (Required) - vApp Name which VM is part of</li>
  <li>vms - (Required) - List of Virtual Machine names to create snapshot for. Below are the snapshot attributes passed with vms,
+ <ul> 
  <li>snapshot_name - (Optional) - Name of Virtual Machine's snapshot</li>
  <li>mem_snapshot - (Optional) - boolean flag true if snapshot should include Virtual Machine's memory else false</li>
  <li>vm_quiesce - (Optional) - boolean flag true if the file system of the Virtual Machine should be quiesced before the snapshot is created. Requires VMware tools to be installed on the vm else false</li>
+ </ul>
  </li>
  <li>state - (Required) "present" to vCD vApp VM snapshot</li>
 </ul>
