@@ -177,5 +177,51 @@
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == "list_networks" (Required) get list of networks</li>
 </ul>
+<h5>Share vapp Across Org</h5>
+<pre>
+<code>
+ - name: share vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    shared_access: ReadOnly
+    operation: share
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>shared_access - (Optional) share access for vApp. Possible values could be 'ReadOnly', 'Change', 'FullControl'</li> 
+<li>operation == "share" (Required) to share vApp across org</li>
+</ul>
+<h5>UnShare vapp</h5>
+<pre>
+<code>
+ - name: unshare vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    operation: unshare
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>operation == "unshare" (Required) to unshare vApp</li>
+</ul>
 </li>
 </ol>
