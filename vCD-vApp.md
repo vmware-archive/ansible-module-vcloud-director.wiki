@@ -201,7 +201,7 @@
 <li>shared_access - (Optional) share access for vApp. Possible values could be 'ReadOnly', 'Change', 'FullControl'</li> 
 <li>operation == "share" (Required) to share vApp across org</li>
 </ul>
-<h5>UnShare vapp</h5>
+<h5>Unshare vapp</h5>
 <pre>
 <code>
  - name: unshare vApp
@@ -222,6 +222,63 @@
 <li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == "unshare" (Required) to unshare vApp</li>
+</ul>
+<h5>Set Metadata</h5>
+<pre>
+<code>
+ - name: set metadata for vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    metadata:
+      sample7: sample-value4
+      sample8: sample-value4
+      sample9: sample-value4
+    operation: set_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>metadata - (Required) a dict containing key-value pairs to be added/updated.
+If an entry with the same key exists, it will be updated with the new
+value. All entries must have the same value type and will be written to
+the same domain with identical visibility.</li>
+<li>domain - (Optional) domain where the new entries would be put. It should be type of client.MetadataDomain. Possible values could be, 'GENERAL'/'SYSTEM'</li>
+<li>visibility - (Optional) visibility of the metadata entries. It should be type of client.MetadataVisibility. Possible values could be,
+'PRIVATE'/'READONLY'/'READWRITE'</li>
+<li>metadata_value_type - (Optional) type of metadata values. It should be type of client.MetadataValueType. Possible values could be,
+'String'/'Number'/'Boolean'/'DateTime'</li>
+<li>operation == "set_meta" (Required) to set metadata for a vApp</li>
+</ul>
+<h5>Get Metadata</h5>
+<pre>
+<code>
+ - name: get metadata for vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    operation: get_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>operation == "get_meta" (Required) to get metadata for a vApp</li>
 </ul>
 </li>
 </ol>
