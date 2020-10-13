@@ -280,5 +280,33 @@ the same domain with identical visibility.</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == "get_meta" (Required) to get metadata for a vApp</li>
 </ul>
+<h5>Set Metadata</h5>
+<pre>
+<code>
+ - name: set metadata for vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    metadata:
+      sample7: sample-value4
+      sample8: sample-value4
+      sample9: sample-value4
+    operation: remove_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>metadata - (Required) a dict containing key-value pairs to be deleted.</li>
+<li>domain - (Optional) domain where the new entries would be put. It should be type of client.MetadataDomain. Possible values could be, 'GENERAL'/'SYSTEM'</li>
+<li>operation == "remove_meta" (Required) to remove metadata for a vApp</li>
+</ul>
 </li>
 </ol>
