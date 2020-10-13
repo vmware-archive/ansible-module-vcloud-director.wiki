@@ -385,5 +385,93 @@
 <li>target_vdc - (Required) name of the target vdc</li>
 <li>operation == "list_nics" (Required) to list vapp vm nics</li>
 </ul>
+<h5>Set Metadata</h5>
+<pre>
+<code>
+ - name: set metadata for vm
+   vcd_vapp:
+    target_vm_name: centos
+    target_vapp: acme_vapp
+    target_vdc: ACME_PAYG
+    metadata:
+      sample7: sample-value4
+      sample8: sample-value4
+      sample9: sample-value4
+    operation: set_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>target_vm_name - (Required) name of the target vm</li>
+<li>target_vapp - (Required) name of the target vapp</li>
+<li>target_vdc - (Required) name of the target vdc</li>
+<li>metadata - (Required) a dict containing key-value pairs to be added/updated. If an entry with the same key exists, it will be updated with the new value. All entries must have the same value type and will be written to the same domain with identical visibility.</li>
+<li>domain - (Optional) domain where the new entries would be put. It should be the type of client.MetadataDomain. Possible values could be, 'GENERAL'/'SYSTEM'</li>
+<li>visibility - (Optional) visibility of the metadata entries. It should be the type of client.MetadataVisibility. Possible values could be,
+'PRIVATE'/'READONLY'/'READWRITE'</li>
+<li>metadata_value_type - (Optional) type of metadata values. It should be type of client.MetadataValueType. Possible values could be,
+'String'/'Number'/'Boolean'/'DateTime'</li>
+<li>operation == "set_meta" (Required) to set metadata for a VM</li>
+</ul>
+<h5>Get Metadata</h5>
+<pre>
+<code>
+ - name: get metadata for vm
+   vcd_vapp:
+    target_vm_name: centos
+    target_vdc: ACME_PAYG
+    target_vapp: acme_vapp
+    operation: get_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>target_vm_name - (Required) name of the target vm</li>
+<li>target_vapp - (Required) name of the target vapp</li>
+<li>target_vdc - (Required) name of the target vdc</li>
+<li>operation == "get_meta" (Required) to get metadata for a VM</li>
+</ul>
+<h5>Remove Metadata</h5>
+<pre>
+<code>
+ - name: remove metadata for vm
+   vcd_vapp:
+    target_vm_name: centos
+    target_vapp: acme_vapp
+    target_vdc: ACME_PAYG
+    metadata:
+      sample7: sample-value4
+      sample8: sample-value4
+      sample9: sample-value4
+    operation: remove_meta
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>target_vm_name - (Required) name of the target vm</li>
+<li>target_vapp - (Required) name of the target vapp</li>
+<li>target_vdc - (Required) name of the target vdc</li>
+<li>metadata - (Required) a dict containing key-value pairs to be deleted.</li>
+<li>domain - (Optional) domain where the new entries would be put. It should be type of client.MetadataDomain. Possible values could be, 'GENERAL'/'SYSTEM'</li>
+<li>operation == "remove_meta" (Required) to remove metadata for a VM</li>
+</ul>
 </li>
 </ol>
