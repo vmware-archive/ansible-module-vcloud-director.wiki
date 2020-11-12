@@ -308,5 +308,53 @@ the same domain with identical visibility.</li>
 <li>domain - (Optional) domain where the new entries would be put. It should be type of client.MetadataDomain. Possible values could be, 'GENERAL'/'SYSTEM'</li>
 <li>operation == "remove_meta" (Required) to remove metadata for a vApp</li>
 </ul>
+<h5>Add Org Network</h5>
+<pre>
+<code>
+ - name: add org network to vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    network: test_network
+    operation: add_org_network
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>network - (Required) the org network name to connect</li>
+<li>operation == "add_org_network" (Required) to connect a org network to vApp</li>
+</ul>
+<h5>Delete Org Network</h5>
+<pre>
+<code>
+ - name: delete org network to vApp
+   vcd_vapp:
+    vapp_name: "test_vapp"
+    vdc: "test_vdc"
+    network: test_network
+    operation: delete_org_network
+</code>
+</pre>
+<h5>Argument Reference</h5>
+<ul>
+<li>user - (Optional) - vCloud Director user name</li>
+<li>password - (Optional) - vCloud Director password</li>
+<li>org - (Optional) - vCloud Director org name to log into</li>
+<li>host - (Optional) - vCloud Director host name</li>
+<li>api_version - (Optional) - Pyvcloud API version</li>
+<li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+<li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
+<li>vdc - (Required) name of the vdc</li>
+<li>network - (Required) the org network name to disconnect</li>
+<li>operation == "delete_org_network" (Required) to disconnect a org network to vApp</li>
+</ul>
 </li>
 </ol>
