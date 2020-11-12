@@ -280,10 +280,10 @@ the same domain with identical visibility.</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>operation == "get_meta" (Required) to get metadata for a vApp</li>
 </ul>
-<h5>Set Metadata</h5>
+<h5>Remove Metadata</h5>
 <pre>
 <code>
- - name: set metadata for vApp
+ - name: remove metadata for vApp
    vcd_vapp:
     vapp_name: "test_vapp"
     vdc: "test_vdc"
