@@ -354,7 +354,7 @@ the same domain with identical visibility.</li>
 <li>vapp_name - (Required) name of the vApp to get a list of networks from</li>
 <li>vdc - (Required) name of the vdc</li>
 <li>network - (Required) the org network name to disconnect</li>
-<li>operation == "delete_org_network" (Required) to disconnect a org network to vApp</li>
+<li>operation == "delete_org_network" (Required) to disconnect a org network from vApp</li>
 </ul>
 </li>
 </ol>
