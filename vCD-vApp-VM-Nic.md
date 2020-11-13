@@ -36,9 +36,9 @@
 <li>network - (Required) name of the vApp network to connect</li>
 <li>ip_allocation_mode - (Required) Set Ip Allocation Mode (DHCP/MANUAL/POOL) for newly added Nic</li>
 <li>ip_address - (Required) Set Ip Address of newly added Nic</li>
-<li>is_primary - (Optional) True, if its a primary nic of the VM</li>
-<li>is_connected - (Optional) True, if the nic has to be connected</li>
-<li>adapter_type - (Optional) nic adapter type.One of NetworkAdapterType values</li>
+<li>is_primary - (Required) True, if its a primary nic of the VM</li>
+<li>is_connected - (Required) True, if the nic has to be connected</li>
+<li>adapter_type - (Required) nic adapter type.One of NetworkAdapterType values</li>
 <li>state == "present" (Required) to create nic</li>
 </ul>
 <hr />
