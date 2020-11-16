@@ -44,7 +44,7 @@ disks - (Optional) list of disk. It has information about disk size and disk con
 <li>size - (Required) an integer disk size which internally converted in size of MB</li>
 <li>controller - (Required) disk controller which needs to be attached with newly added disk. Possible values are
 `VirtualSCSI, lsilogic, lsilogicsas, buslogic`</li>
-<li>name - (Optional) name of the new disk. The disk name has to be in the format "Hard disk <0/1/2...>".
+<li>name - (Optional) name of the new disk. The disk name has to be in the format "Hard disk <1/2/3...>".
 </ul>
 </li>
 <li>state == "present" (Required) to create disk</li>
