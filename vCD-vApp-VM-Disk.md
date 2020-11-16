@@ -16,8 +16,10 @@
      disks:
       - size: 1
         controller: lsilogic
+        name: "Hard disk 1"
       - size: 1
         controller: VirtualSCSI
+        name: "Hard disk 2"
      state: "present"
 </code>
 </pre>
@@ -40,8 +42,9 @@ used.
 disks - (Optional) list of disk. It has information about disk size and disk controller
 <ul>
 <li>size - (Required) an integer disk size which internally converted in size of MB</li>
-<li>controller - (Optional) disk controller which needs to be attached with newly added disk. Possible values are
-`VirtualSCSI, lsilogic, lsilogicsas, buslogic`</li> 
+<li>controller - (Required) disk controller which needs to be attached with newly added disk. Possible values are
+`VirtualSCSI, lsilogic, lsilogicsas, buslogic`</li>
+<li>name - (Optional) name of the new disk. The disk name has to be in the format "Hard disk <INDEX>".
 </ul>
 </li>
 <li>state == "present" (Required) to create disk</li>
