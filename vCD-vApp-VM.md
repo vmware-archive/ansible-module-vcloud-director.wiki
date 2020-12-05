@@ -333,6 +333,8 @@
 <li>target_vm_name - (Required) name of the target vm</li>
 <li>target_vapp - (Required) name of the target vapp</li>
 <li>target_vdc - (Required) name of the target vdc</li>
+<li>force_customization - (Optional) True/False if need to use force customization while deploying the vm. The default value
+is False</li>
 <li>operation == "deploy" (Required) to deploy vapp vm</li>
 </ul>
 <hr />
