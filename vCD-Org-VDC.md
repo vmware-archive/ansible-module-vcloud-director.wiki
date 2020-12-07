@@ -157,14 +157,21 @@
  <h3>Org VDC Operations</h3>
  <ul>
  <li>
- <h5>List Org VDC(s)</h5>
+ <h5>Add Storage Profile(s) to Org VDC</h5>
  </li>
 </ul>
  <pre>
  <code>
- - name: list_vdcs
+ - name: add_storage_profile to org vdc
    vcd_org_vdc:
-    operation: list_vdcs
+     vdc_org_name: Acme
+     vdc_name: ACME_PAYGG
+     storage_profiles:
+       - name: 'VM Encryption Policy'
+         enabled: true
+         default: false
+         limit: 1000
+     operation: add_storage_profile
  </code>
  </pre>
  <h5>Argument Reference</h5>
@@ -175,7 +182,85 @@
  <li>host - (Optional) - vCloud Director host name</li>
  <li>api_version - (Optional) - Pyvcloud API version</li>
  <li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
- <li>operation == "list_vdcs" (Required) to list org vdc(s)</li>
+ <li>vdc_name - Name of the vdc</li>
+ <li>vdc_org_name - associated organization with vdc</li>
+ <li>storage_profiles - (Required) list of storage profiles to be added to the org vdc
+ <ul> 
+   <li>name - (Required) name of the storage profile</li>
+   <li>enabled - (Optional) True, if the profile should be enabled (default to False)</li>
+   <li>default -  (Optional) True, if the profile should be the default profile (default to False)</li>
+   <li>limit_in_mb - (Required) the profile limit in MB</li>
+ </ul>
+ </li>
+ <li>operation == "add_storage_profile" (Required) to add storage profiles to vdc</li>
 </ul>
+ <h5>Update Storage Profile(s) for Org VDC</h5>
+ </li>
+</ul>
+ <pre>
+ <code>
+ - name: update_storage_profile for org vdc
+   vcd_org_vdc:
+     vdc_org_name: Acme
+     vdc_name: ACME_PAYGG
+     storage_profiles:
+       - name: 'VM Encryption Policy'
+         enabled: true
+         default: false
+         limit: 1000
+     operation: update_storage_profile
+ </code>
+ </pre>
+ <h5>Argument Reference</h5>
+ <ul>
+ <li>user - (Optional) - vCloud Director user name</li>
+ <li>password - (Optional) - vCloud Director password</li>
+ <li>org - (Optional) - vCloud Director org name to log into</li>
+ <li>host - (Optional) - vCloud Director host name</li>
+ <li>api_version - (Optional) - Pyvcloud API version</li>
+ <li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+ <li>vdc_name - Name of the vdc</li>
+ <li>vdc_org_name - associated organization with vdc</li>
+ <li>storage_profiles - (Required) list of storage profiles to be updated for the org vdc
+ <ul> 
+   <li>name - (Required) name of the storage profile</li>
+   <li>enabled - (Optional) True, if the profile should be enabled (default to False)</li>
+   <li>default -  (Optional) True, if the profile should be the default profile (default to False)</li>
+   <li>limit_in_mb - (Required) the profile limit in MB</li>
+ </ul>
+ </li>
+ <li>operation == "update_storage_profile" (Required) to update storage profiles for vdc</li>
+</ul>
+</ul>
+<ul>
+ <li>
+ <h5>Delete Storage Profile(s) to Org VDC</h5>
+ </li>
+</ul>
+ <pre>
+ <code>
+ - name: delete_storage_profile to org vdc
+   vcd_org_vdc:
+     vdc_org_name: Acme
+     vdc_name: ACME_PAYGG
+     storage_profiles:
+       - name: 'VM Encryption Policy'
+     operation: delete_storage_profile
+ </code>
+ </pre>
+ <h5>Argument Reference</h5>
+ <ul>
+ <li>user - (Optional) - vCloud Director user name</li>
+ <li>password - (Optional) - vCloud Director password</li>
+ <li>org - (Optional) - vCloud Director org name to log into</li>
+ <li>host - (Optional) - vCloud Director host name</li>
+ <li>api_version - (Optional) - Pyvcloud API version</li>
+ <li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
+ <li>vdc_name - Name of the vdc</li>
+ <li>vdc_org_name - associated organization with vdc</li>
+ <li>storage_profiles - (Required) list of storage profiles to be deleted from the org vdc</li>
+ <li>operation == "delete_storage_profile" (Required) to delete storage profiles from vdc</li>
+</ul>
+<ul>
 </li>
 </ol>
