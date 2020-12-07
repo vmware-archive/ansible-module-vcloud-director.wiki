@@ -194,6 +194,7 @@
  </li>
  <li>operation == "add_storage_profile" (Required) to add storage profiles to vdc</li>
  </ul>
+ <hr />
  <ul>
  <li>
  <h5>Update Storage Profile(s) for Org VDC</h5>
@@ -233,6 +234,7 @@
  </li>
  <li>operation == "update_storage_profile" (Required) to update storage profiles for vdc</li>
  </ul>
+ <hr />
  <ul>
  <li>
  <h5>Delete Storage Profile(s) to Org VDC</h5>
