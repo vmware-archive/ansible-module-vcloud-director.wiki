@@ -142,7 +142,7 @@
             for any virtual CPU that is allocated to a VM</li>
 <li>is_thin_provision - (Optional) true/false, true to request thin provisioning else false</li>
  <li>is_enabled - (Optional) To enable/disable the vdc. The default value is true.</li>
- <li>state == "update" (Required) to update vdc</li>
+ <li>state == "update" (Required) to update the vdc</li>
  </ul>
 <hr />
 <ul>
