@@ -107,7 +107,7 @@
    vcd_org_vdc:
     vdc_name: "test_vdc"
     vdc_org_name: test_org
-    is_enabled: "true"
+    is_enabled: true
     state: "update"
  </code>
  </pre>
@@ -119,9 +119,29 @@
  <li>host - (Optional) - vCloud Director host name</li>
  <li>api_version - (Optional) - Pyvcloud API version</li>
  <li>verify_ssl_certs - (Optional) - true to enforce to verify ssl certificate for each requests else false</li>
- <li>vdc_name - Name of the vdc</li>
- <li>vdc_org_name - associated organization with vdc</li> 
- <li>is_enabled - To enable/disable the vdc. The default value is true.</li>
+ <li>vdc_name - (Required) Name of the vdc</li>
+ <li>vdc_org_name - (Required) associated organization with vdc</li>
+ <li>description - (Optional) description of the new org vdc</li>
+ <li>allocation_model - (Optional) allocation model used by this vdc. Accepted values are 'AllocationVApp', 'AllocationPool' or 'ReservationPool'</li>
+ <li>cpu_units - (Optional) unit for compute capacity allocated to this vdc. Accepted values are 'MHz' or 'GHz'. Default value is 'MHz'</li>
+ <li>cpu_allocated - (Optional) capacity that is committed to be available. Default value is 1</li>
+ <li>cpu_limit - (Optional) capacity limit relative to the value specified for allocation. Default value is 1</li>
+ <li>mem_units - (Optional) unit for memory capacity allocated to this vdc. Acceptable values are 'MB' or 'GB'. Default value is 'MB'</li>
+ <li>mem_allocated - (Optional) memory capacity that is committed to be available.. Default value is 1</li>
+ <li>mem_limit - (Optional) memory capacity limit relative to the value specified for allocation. Default value is 1</li>
+ <li>nic_quota - (Optional) maximum number of virtual NICs allowed in this vdc. Defaults to 0, which specifies an unlimited number</li>
+<li>network_quota - (Optional) maximum number of network objects that can be deployed in this vdc. Defaults to 0, which means no networks can be deployed</li>
+<li>vm_quota - (Optional) maximum number of VMs that can be created in this vdc. Defaults to 0, which specifies an unlimited number</li>
+<li>resource_guaranteed_memory - (Optional) percentage of allocated CPU
+            resources guaranteed to vApps deployed in this vdc. Value defaults
+            to 1.0 if the element is empty</li>
+<li>resource_guaranteed_cpu - (Optional) percentage of allocated memory
+            resources guaranteed to vApps deployed in this vdc. Value defaults
+            to 1.0 if the element is empty</li>
+<li>vcpu_in_mhz - (Optional) specifies the clock frequency, in MegaHertz,
+            for any virtual CPU that is allocated to a VM</li>
+<li>is_thin_provision - (Optional) true/false, true to request thin provisioning else false</li>
+ <li>is_enabled - (Optional) To enable/disable the vdc. The default value is true.</li>
  <li>state == "update" (Required) to update vdc</li>
  </ul>
 <hr />
