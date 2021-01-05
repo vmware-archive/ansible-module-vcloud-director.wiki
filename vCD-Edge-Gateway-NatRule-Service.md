@@ -1,10 +1,10 @@
 <h2>vCD Edge Gateway NatRule Service Example Usage</h2>
 <ol>
 <li>
-<h3>vCD Edge Gateway NatRule Service States</h3>
+<h3>NatRule Service States</h3>
 <ul>
 <li>
-<h5>Create vCD Edge Gateway NatRule Service</h5>
+<h5>Create NatRule Service</h5>
 </li>
 </ul>
  <pre>
@@ -53,7 +53,7 @@
 <hr />
 <ul>
 <li>
- <h5>Update vCD Edge Gateway NatRule Services</h5>
+ <h5>Update NatRule Services</h5>
  </li>
 </ul>
  <pre>
@@ -102,7 +102,7 @@
 <hr />
 <ul>
 <li>
- <h5>Delete vCD Edge Gateway NatRule Services</h5>
+ <h5>Delete NatRule Services</h5>
  </li>
 </ul>
  <pre>
@@ -137,10 +137,10 @@
 </ul>
 <hr />
 <li>
-<h3>vCD Edge Gateway NatRule Service Operations</h3>
+<h3>NatRule Service Operations</h3>
 <ul>
  <li>
- <h5>List Edge Gateway Nat rules</h5>
+ <h5>List Nat rules</h5>
  </li>
 </ul>
  <pre>

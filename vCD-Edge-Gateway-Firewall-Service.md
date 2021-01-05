@@ -1,10 +1,10 @@
 <h2>vCD Edge Gateway Firewall Service Example Usage</h2>
 <ol>
 <li>
-<h3>vCD Edge Gateway Firewall Service States</h3>
+<h3>Firewall Service States</h3>
 <ul>
 <li>
-<h5>Create vCD Edge Gateway Firewall Service</h5>
+<h5>Create Firewall Service</h5>
 </li>
 </ul>
  <pre>
@@ -76,7 +76,7 @@
 <hr />
 <ul>
 <li>
- <h5>Update vCD Edge Gateway Firewall Services</h5>
+ <h5>Update Firewall Services</h5>
  </li>
 </ul>
  <pre>
@@ -137,7 +137,7 @@
 <hr />
 <ul>
 <li>
- <h5>Delete vCD Edge Gateway Firewall Services</h5>
+ <h5>Delete Firewall Services</h5>
  </li>
 </ul>
  <pre>
@@ -173,10 +173,10 @@
 </ul>
 <hr />
 <li>
-<h3>vCD Edge Gateway Firewall Service Operations</h3>
+<h3>Firewall Service Operations</h3>
 <ul>
  <li>
- <h5>List Edge Gateway Firewalls</h5>
+ <h5>List Firewalls</h5>
  </li>
 </ul>
  <pre>
