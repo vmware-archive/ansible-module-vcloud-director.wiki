@@ -14,11 +14,19 @@
      vm_name: test_vm
      vapp: test_vapp
      vdc: test_vdc
-     network: acme_internal_direct
-     ip_allocation_mode: DHCP
-     is_connected: True
-     is_primary: False
-     adapter_type: E1000
+     nics:
+     - nic_id: 1
+       network: acme_vapp_network
+       ip_allocation_mode: MANUAL
+       ip_address: "192.168.102.4"
+       is_connected: True
+       adapter_type: E1000
+     - nic_id: 2
+       network: acme_vapp_network
+       ip_allocation_mode: MANUAL
+       ip_address: "192.168.102.4"
+       is_connected: True
+       adapter_type: E1000
      state: present
 </code>
 </pre>
@@ -33,12 +41,16 @@
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
+<li>nics - (Required) List of NICs</li>
+<ul>
+<li>nic_id - (Required) Nic id</li>
 <li>network - (Required) name of the vApp network to connect</li>
 <li>ip_allocation_mode - (Required) Set Ip Allocation Mode (DHCP/MANUAL/POOL) for newly added Nic</li>
 <li>ip_address - (Required) Set Ip Address of newly added Nic</li>
 <li>is_primary - (Required) True, if its a primary nic of the VM</li>
 <li>is_connected - (Required) True, if the nic has to be connected</li>
 <li>adapter_type - (Required) nic adapter type.One of NetworkAdapterType values</li>
+</ul>
 <li>state == "present" (Required) to create nic</li>
 </ul>
 <hr />
@@ -54,9 +66,11 @@
     vm_name: test_vm
     vapp: test_vapp
     vdc: test_vdc
-    network: web2Network
-    ip_allocation_mode: MANUAL
-    ip_address: 172.16.1.122
+    nics:
+    - nic_id: 1
+      is_connected: True
+    - nic_id: 2
+      is_connected: False
     state: update
 </code>
 </pre>
@@ -70,11 +84,16 @@
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>network - (Required) name of the connected vApp network with the nic to be updated</li>
-<li>ip_allocation_mode - (Optional) Set Ip Allocation Mode (DHCP/MANUAL/POOL) for the Nic</li>
-<li>ip_address - (Optional) Set Ip Address for the Nic</li>
-<li>is_primary - (Optional) True, if the nic needs to be updated as primary nic of the VM</li>
-<li>is_connected - (Optional) True, if the nic has to be connected</li>
+<li>nics - (Required) List of NICs</li>
+<ul>
+<li>nic_id - (Optional) Nic id. Default is 0</li>
+<li>network - (Required) name of the vApp network to connect</li>
+<li>ip_allocation_mode - (Optional) Set Ip Allocation Mode (DHCP/MANUAL/POOL). Default is None</li>
+<li>ip_address - (Optional) Set Ip Address of Nic. Default is None</li>
+<li>is_primary - (Optional) True, if its a primary nic of the VM. Default is False</li>
+<li>is_connected - (Optional) True, if the nic has to be connected. Default is False</li>
+<li>adapter_type - (Optional) nic adapter type.One of NetworkAdapterType values. Default is None</li>
+</ul>
 <li>state == "update" (Required) to update nic</li>
 </ul>
 <hr />
@@ -90,8 +109,9 @@
      vm_name: test_vm
      vapp: test_vapp
      vdc: test_vdc
-     nic_ids:
-       - 1
+     nics:
+     - nic_id: 1
+     - nic_id: 2
      state: absent
 </code>
 </pre>
@@ -106,7 +126,10 @@
 <li>vm_name - (Required) name of the VM</li>
 <li>vapp - (Required) name of the vApp</li>
 <li>vdc - (Required) name of the vdc</li>
-<li>nic_ids - (Required) list of nic ids to be deleted</li>
+<li>nics - (Required) List of NICs</li>
+<ul>
+<li>nic_id - (Required) Nic id</li>
+</ul>
 <li>state == "absent" (Required) to delete nic</li>
 </ul>
 </li>
